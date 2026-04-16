@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+    <form id="loginForm" class="card">
+        <h2>Login</h2>
+        <input type="email" id="loginEmail" placeholder="Enter Email">
+        <input type="password" id="loginPassword" placeholder="Enter Password">
+        <button type="submit">Login</button>
+        <p id="loginMsg"></p>
+        <a href="signup.html">Create Account</a>
+    </form>
+</div>
+
+<script src="js/auth.js"></script>
+</body>
+</html>
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Signup</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+    <form id="signupForm" class="card">
+        <h2>Signup</h2>
+        <input type="text" id="name" placeholder="Full Name">
+        <input type="email" id="email" placeholder="Enter Email">
+        <input type="password" id="password" placeholder="Password">
+        <input type="password" id="confirmPassword" placeholder="Confirm Password">
+        <button type="submit">Signup</button>
+        <p id="signupMsg"></p>
+        <a href="index.html">Already Have Account?</a>
+    </form>
+</div>
+
+<script src="js/auth.js"></script>
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Home</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="card">
+        <h1>Welcome</h1>
+        <h2 id="userName"></h2>
+        <p id="userEmail"></p>
+        <button onclick="logout()">Logout</button>
+    </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
